@@ -73,7 +73,6 @@ class Agente:
         raise NotImplementedError("Debes implementar el método decidir()")
 
     def al_iniciar(self):
-        """Opcional: se llama al comenzar la simulación."""
         pass
 
 
